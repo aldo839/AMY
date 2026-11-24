@@ -1,0 +1,14 @@
+{
+    "nav": {
+        "artworks": "oeuvres",
+        "exhibitions": "Expositions",
+        "artists": "Artistes",
+        "gallery": "Galeries"
+    },
+
+    "auth": {
+        "login": "Connexion",
+        "logout": "Déconnexion",
+        "register": "Créer un compte"
+    }
+}

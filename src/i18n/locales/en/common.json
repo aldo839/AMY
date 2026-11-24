@@ -1,0 +1,14 @@
+{
+    "nav": {
+        "artworks": "Artworks",
+        "exhibitions": "Exhibitions",
+        "artists": "Artists",
+        "gallery": "Gallery"
+    },
+
+    "auth": {
+        "login": "Login",
+        "logout": "Logout",
+        "register": "Register"
+    }
+}
