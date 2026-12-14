@@ -9,27 +9,16 @@ function Navbar () {
 
     return (
         
-        <header className="flex items-center justify-between w-full py-[0.6%] px-[5%] bg-white">
+        <header className="flex items-center justify-between w-full py-[2%] md:py-[0.6%] px-[2%] md:px-[5%] bg-white border-b border-gray-300 sticky top-0">
 
             <div className="shrink-0">
-                <img src={amyLogo} alt="amy-logo" className="h-10 w-auto p-0 m-0" />
+                <img src={amyLogo} alt="amy-logo" className="h-7 md:h-10 w-auto p-0 m-0" />
             </div>
 
-            <nav className="flex-1 flex justify-center">
+            <nav className="hidden sm md:flex justify-center">
+
                 <ul className="flex gap-2 items-center">
-                    <li>
-                        <NavLink to={"/artworks"}
-                            className={({ isActive }) => 
-                                `flex gap-2 items-center px-4 text-lg ${
-                                    isActive
-                                        ? "text-black font-semibold bg-gray-100 py-1"
-                                        : "text-gray-700 hover:text-black hover:bg-gray-50"
-                                }`
-                            }
-                        >
-                            {t('nav.artworks')}
-                        </NavLink>
-                    </li>
+
                     <li>
                         <NavLink to={"/exhibitions"}
                             className={({ isActive }) => 
@@ -41,6 +30,19 @@ function Navbar () {
                             }
                         >
                             {t('nav.exhibitions')}
+                        </NavLink>
+                    </li>
+                    <li>
+                        <NavLink to={"/artworks"}
+                            className={({ isActive }) => 
+                                `flex gap-2 items-center px-4 text-lg ${
+                                    isActive
+                                        ? "text-black font-semibold bg-gray-100 py-1"
+                                        : "text-gray-700 hover:text-black hover:bg-gray-50"
+                                }`
+                            }
+                        >
+                            {t('nav.artworks')}
                         </NavLink>
                     </li>
                     <li>
@@ -70,21 +72,22 @@ function Navbar () {
                         </NavLink>
                     </li>
                 </ul>
-
             </nav>
 
 
-                <div className="flex items-center gap-10 shrink-0">
+            <div className="flex items-center gap-5 md:gap-10 shrink-0">
 
-                    <LanguageSwitcher />
+                <LanguageSwitcher />
 
-                    <NavLink
-                        to="/login"
-                        className="px-4 py-2 border bg-white rounded-full text-gray-800 transition-colors hover:text-white hover:bg-black"
-                    >
-                        {t("auth.login")}
-                    </NavLink>
-                </div>
+                <NavLink
+                    to="/login"
+                    className="px-2 md:px-4 py-1 md:py-2 border bg-white rounded-full text-gray-800 transition-colors hover:text-white hover:bg-black"
+                >
+                    {t("auth.login")}
+                </NavLink>
+            </div>
+
+            
 
         </header>
 

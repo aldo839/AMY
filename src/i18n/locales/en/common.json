@@ -10,5 +10,45 @@
         "login": "Login",
         "logout": "Logout",
         "register": "Register"
+    },
+
+    "hero": {
+        "title": "Art meet you, easily accessible, based on your preferences.",
+        "description": "Discorver running artz exhibitions from where you are, explore original works and limited editions directly from talented artists and selected galleries.",
+        "artworks": "Discorver works",
+        "artists": "Meet the artists"
+    },
+
+    "artworks": {
+        "catalog": "CATALOG",
+        "recent": "Recent artworks",
+        "medium": "MEDIUM"
+    },
+
+    "artistPage": {
+        "title": "CREATORS",
+        "description": "Featured artists"
+    },
+
+    "artworkType": {
+        "type": "Filter by artwork type"
+    },
+
+    "artist": {
+        "speciality": "Filter by category",
+        "profileLink": "VIEW PROFILE"
+    },
+
+    "exhibitionPage": {
+        "title": "EXHIBITIONS",
+        "description": "Running exhibitions",
+        "filteredCity": "Filter by city"
+    },
+
+    "gallery": {
+        "title": "PATNERS",
+        "description": "Seclected galleries",
+        "filteredCity": "Filtrez par ville"
     }
+
 }

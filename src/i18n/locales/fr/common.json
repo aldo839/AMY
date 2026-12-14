@@ -1,6 +1,6 @@
 {
     "nav": {
-        "artworks": "oeuvres",
+        "artworks": "Œuvres",
         "exhibitions": "Expositions",
         "artists": "Artistes",
         "gallery": "Galeries"
@@ -10,5 +10,45 @@
         "login": "Connexion",
         "logout": "Déconnexion",
         "register": "Créer un compte"
+    },
+
+    "hero": {
+        "title": "L'art vient à ta rencontre, simplement accéssible et celon tes préférences.",
+        "description": "Découvrez les expositions artistiques en cours et plus proche de chez vous, explorez des œuvres originales et éditions limitées directement auprès d'artistes talentueux et de galéries sélectionnées.",
+        "artworks": "Decouvrir les œuvres",
+        "artists": "Recontrer les artistes"
+    },
+
+    "artworks": {
+        "catalog": "CATALOGUE",
+        "recent": "Œuvres récentes",
+        "medium": "MÉDIUM"
+    },
+
+    "artistPage": {
+        "title": "CREATEURS",
+        "description": "Artistes en vedette"
+    },
+
+    "artworkType": {
+        "type": "Filtrez un type d'œuvre"
+    },
+
+    "artist": {
+        "speciality": "Filtrez par catégorie",
+        "profileLink": "VOIR LE PROFIL"
+    },
+
+    "exhibitionPage": {
+        "title": "EXPOSITIONS",
+        "description": "Expositions en cours",
+        "filteredCity": "Filtrez par ville"
+    },
+
+    "gallery": {
+        "title": "PARTENAIRES",
+        "description": "Galéries sélectionnées",
+        "filteredCity": "Filtrez par ville"
     }
+    
 }
